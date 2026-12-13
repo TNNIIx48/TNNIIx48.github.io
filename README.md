@@ -1,3 +1,3 @@
 - https://TNNIIx48.github.io/plaintext
 - https://TNNIIx48.github.io/MyProfile
-- https://TNNIIx48.github.io/Steg.md
+- https://TNNIIx48.github.io/Steg
