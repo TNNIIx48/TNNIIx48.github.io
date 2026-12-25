@@ -7,7 +7,7 @@
 # user ที่สร้างขึ้นมาเอง (เป็น ชื่อของตัวเอง)
 
 
-![Linux-image](Image\Linux-who.png)
+![Linux-AddUser](image\lets_colab\add_user.png)
 ![Linux-image](Image\Linux-Lets-Collab\Linux-who2.png)
 ![Linux-image](Image\Linux-Lets-Collab\linux-group.png)
 ![Linux-image](Image\Linux-Lets-Collab\Linux-create-user.png)
