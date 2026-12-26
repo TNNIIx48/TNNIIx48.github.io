@@ -19,11 +19,10 @@
 
 ### 2.1 ผ่าน CMD (Windows)
 
-![ssh ผ่าน CMD](images/Lets_colab/colab_cmd.png)
-
 ### 2.2 ผ่าน Termius (Android)
-
-![ssh ผ่าน Termius บน Android](images/Lets_colab/colab_mobile.jpg)
+### ใช้ hotspot
+![ssh ผ่าน CMD](images/Lets_colab/colab_gateway.png)
+![ssh ผ่าน CMD](images/Lets_colab/colab_mobile.jpg)
 
 ---
 
