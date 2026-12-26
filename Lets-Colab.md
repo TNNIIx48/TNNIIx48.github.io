@@ -2,30 +2,62 @@
 
 ## สมาชิกในกลุ่ม
 
-| Name | GitHub Pages |
-| --- | --- |
-| Anupat Sombatsri | [kooigol123.github.io/Lets-Collab](https://kooigol123.github.io/Lets-Collab) |
-| Saheedan Todtan | [TNNIIx48.github.io/Lets-Collab](https://TNNIIx48.github.io/Lets-Collab) |
+| Name | User บน Linux | GitHub Pages |
+| --- | --- | --- |
+| Anupat Sombatsri | `anupat` | [kooigol123.github.io/Lets-Collab](https://kooigol123.github.io/Lets-Collab) |
+| Saheedan Todtan | `saheedan` | [TNNIIx48.github.io/Lets-Collab](https://TNNIIx48.github.io/Lets-Collab) |
+
+## สรุปตามเกณฑ์
+
+| เกณฑ์ | สิ่งที่ทำ | หลักฐาน |
+| --- | --- | --- |
+| ssh มาอยู่ร่วมกัน | ตรวจสอบด้วยคำสั่ง `who` | หัวข้อที่ 1 |
+| ssh มาจากต่างแอป/ระบบ | PowerShell, PuTTY และ Termius | หัวข้อที่ 2 |
+| user ที่สร้างขึ้นมาเอง | สร้าง user `saheedan` และ `anupat` | หัวข้อที่ 3 |
 
 ---
 
-## 1. ssh มาอยู่ร่วมกัน (เช็คด้วย `who`)
+## 1. ssh มาอยู่ร่วมกัน
 
-![ผลลัพธ์คำสั่ง who แสดงผู้ใช้ที่ ssh เข้ามาพร้อมกัน](images/Lets_colab/all_who.png)
+ใช้คำสั่ง `who` เพื่อดูผู้ใช้ทั้งหมดที่กำลังเชื่อมต่ออยู่ในเครื่องเดียวกัน
+
+![ผลลัพธ์คำสั่ง who](images/Lets_colab/all_who.png)
 
 ---
 
 ## 2. ssh มาจากต่างแอป/ระบบ
 
-### 2.1 ผ่าน CMD (Windows)
+| ระบบ | แอปที่ใช้ |
+| --- | --- |
+| Windows | PowerShell |
+| Windows | PuTTY |
+| Android | Termius (ผ่าน hotspot) |
 
-### 2.2 ผ่าน Termius (Android)
-### ใช้ hotspot
-![ssh ผ่าน CMD](images/Lets_colab/colab_gateway.png)
-![ssh ผ่าน CMD](images/Lets_colab/colab_mobile.jpg)
+### 2.1 Windows: PowerShell
+
+![ssh ผ่าน PowerShell](images/Lets_colab/colab_powershell.png)
+
+### 2.2 Windows: PuTTY
+
+![ssh ผ่าน PuTTY](images/Lets_colab/colab_putty.png)
+
+### 2.3 Android,ios : Termius
+
+เชื่อมต่อผ่าน hotspot
+
+**ข้อมูล gateway ของเครือข่าย Android**
+
+![ข้อมูล gateway เมื่อใช้ hotspot](images/Lets_colab/colab_gateway.png)
+
+**หน้าจอ ssh บนมือถือ Ios**
+
+![ssh ผ่าน Termius บน Android](images/Lets_colab/colab_mobile.jpg)
 
 ---
 
-## 3. user ที่สร้างขึ้นมาเอง (เป็นชื่อของตัวเอง)
+## 3. user ที่สร้างขึ้นมาเอง
 
-![การสร้าง user เป็นชื่อของตัวเอง](images/Lets_colab/add_user.png)
+สร้าง user เป็นชื่อของสมาชิกแต่ละคน ได้แก่ `saheedan` และ `anupat`
+
+![การสร้าง user saheedan และ anupat](images/Lets_colab/add_user.png)
+
